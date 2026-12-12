@@ -1,0 +1,11 @@
+{
+  "name": "Pente Doors — Stolarski nalozi",
+  "short_name": "Pente Doors",
+  "description": "Izrada, evidencija i štampa stolarskih naloga za vrata.",
+  "lang": "bs",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1f2",
+  "theme_color": "#9c3f3f"
+}
