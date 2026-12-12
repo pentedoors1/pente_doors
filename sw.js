@@ -1,4 +1,4 @@
-const CACHE_NAME = "pente-doors-v2";
+const CACHE_NAME = "pente-doors-v5";
 const APP_FILES = ["./", "./index.html", "./manifest.webmanifest"];
 
 self.addEventListener("install", event => {
@@ -47,4 +47,7 @@ self.addEventListener("fetch", event => {
     }))
   );
 });
+
+
+
 
